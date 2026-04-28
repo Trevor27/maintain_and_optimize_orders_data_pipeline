@@ -1,0 +1,11 @@
+order_id,line_no,sku,quantity,unit_price,category
+1001,1,SKU-A100,2,25.00,Electronics
+1001,2,SKU-B200,1,100.00,Electronics
+1002,1,SKU-C300,3,29.99,Books
+1003,1,SKU-D400,1,220.50,Clothing
+1004,1,SKU-E500,5,9.00,Accessories
+1005,1,SKU-F600,1,310.75,Furniture
+1006,1,SKU-G700,2,87.63,Kitchen
+1001,3,SKU-H800,0,15.00,Books
+1002,2,SKU-I900,1,-5.00,Toys
+9999,1,SKU-J100,2,40.00,Sports

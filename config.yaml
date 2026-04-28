@@ -1,0 +1,11 @@
+database:
+  host: localhost
+  port: 5433
+  dbname: orders_pipeline
+  user: postgres
+  password: password
+
+files:
+  customers_csv: data/customers.csv
+  orders_jsonl: data/orders.jsonl
+  order_items_csv: data/order_items.csv
