@@ -36,7 +36,7 @@ def transform_customers(df: pd.DataFrame) -> TransformResult:
     2. Remove invalid emails (no @ sign)
     3. Deduplicate by email, keeping earliest signup_date
 
-    Records with missing country_code are kept (it's optional).
+    Records with missing country_code are kept.
     """
     total = len(df)
     reasons = {}
