@@ -1,9 +1,7 @@
 customer_id,email,full_name,signup_date,country_code,is_active
-1,alice@example.com,Alice Johnson,2023-01-15,US,true
-2,bob@example.com,Bob Smith,2023-03-22,GB,true
-3,carol@example.com,Carol Williams,2023-06-10,CA,true
-4,dave@example.com,Dave Brown,2023-08-05,AU,false
-5,eve@example.com,Eve Davis,2023-11-20,DE,true
-6,frank@example.com,Frank Miller,2024-01-08,,true
-7,ALICE@example.com,Alice J. Duplicate,2024-02-14,US,true
-8,bademail.com,Grace Wilson,2023-09-30,FR,false
+1,jane.doe@example.com,Jane Doe,2024-01-10,ZA,true
+2,JOHN.Smith@Example.com,John Smith,2024-02-15,ZA,true
+3,alex.null@example.com,Alex Null,2024-01-20,,true
+4,dup.email@EXAMPLE.com,Dupe A,2024-01-01,ZA,true
+5,dup.email@example.com,Dupe B,2024-02-01,ZA,true
+6,bademail,No At Sign,2024-01-05,ZA,true
